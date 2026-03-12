@@ -1,0 +1,11 @@
+# Optional dependencies for parts that run outside Isaac Sim:
+# - Policy export (ONNX): torch, onnx, stable-baselines3
+# - ROS2 policy node: numpy, stable-baselines3 (for .zip) or onnxruntime (for ONNX)
+# Isaac Sim / Isaac Lab are installed separately and provide their own Python.
+
+numpy>=1.24
+# For SB3 policy loading in ROS2 node:
+# stable-baselines3>=2.0
+# For ONNX export and inference:
+# torch onnx onnxruntime
+# For ROS2: use your distro's ros-humble-* or install from apt

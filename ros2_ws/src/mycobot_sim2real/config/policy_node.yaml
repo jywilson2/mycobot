@@ -1,0 +1,13 @@
+# Policy node and joint command publisher config
+# Adjust topic names to match your myCobot ROS2 driver.
+
+policy_node:
+  ros__parameters:
+    command_topic: "joint_commands"
+    # POLICY_PATH set via launch argument or env
+
+joint_command_publisher:
+  ros__parameters:
+    input_topic: "joint_commands"
+    output_topic: "joint_trajectory_controller/joint_trajectory"
+    joint_names: ["joint1", "joint2", "joint3", "joint4", "joint5", "joint6"]
